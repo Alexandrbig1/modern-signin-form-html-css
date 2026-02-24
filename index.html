@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML Form</title>
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+        font-family: "Segoe UI", system-ui, sans-serif;
+      }
+
+      .card {
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 24px;
+        padding: 48px 40px;
+        width: 100%;
+        max-width: 420px;
+        box-shadow:
+          0 8px 32px rgba(0, 0, 0, 0.4),
+          inset 0 1px 0 rgba(255, 255, 255, 0.1);
+      }
+
+      .card-header {
+        text-align: center;
+        margin-bottom: 40px;
+      }
+
+      .card-header h1 {
+        font-size: 1.75rem;
+        font-weight: 700;
+        color: #ffffff;
+        letter-spacing: -0.5px;
+      }
+
+      .card-header p {
+        margin-top: 8px;
+        font-size: 0.9rem;
+        color: rgba(255, 255, 255, 0.45);
+      }
+
+      .form-group {
+        position: relative;
+        margin-bottom: 28px;
+      }
+
+      .form-group input {
+        width: 100%;
+        padding: 18px 16px 6px;
+        background: rgba(255, 255, 255, 0.07);
+        border: 1.5px solid rgba(255, 255, 255, 0.12);
+        border-radius: 12px;
+        color: #ffffff;
+        font-size: 1rem;
+        outline: none;
+        transition:
+          border-color 0.3s ease,
+          background 0.3s ease,
+          box-shadow 0.3s ease;
+      }
+
+      .form-group input::placeholder {
+        color: transparent;
+      }
+
+      .form-group input:focus {
+        border-color: #7c6af7;
+        background: rgba(124, 106, 247, 0.08);
+        box-shadow: 0 0 0 4px rgba(124, 106, 247, 0.15);
+      }
+
+      .form-group label {
+        position: absolute;
+        left: 16px;
+        top: 50%;
+        transform: translateY(-50%);
+        font-size: 1rem;
+        color: rgba(255, 255, 255, 0.4);
+        pointer-events: none;
+        transition:
+          top 0.25s cubic-bezier(0.4, 0, 0.2, 1),
+          font-size 0.25s cubic-bezier(0.4, 0, 0.2, 1),
+          color 0.25s ease,
+          transform 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      .form-group input:focus + label,
+      .form-group input:not(:placeholder-shown) + label {
+        top: 10px;
+        transform: translateY(0);
+        font-size: 0.72rem;
+        color: #a895fa;
+        font-weight: 600;
+        letter-spacing: 0.3px;
+      }
+
+      .submit-btn {
+        width: 100%;
+        padding: 15px;
+        margin-top: 8px;
+        background: linear-gradient(135deg, #7c6af7, #a855f7);
+        border: none;
+        border-radius: 12px;
+        color: #ffffff;
+        font-size: 1rem;
+        font-weight: 600;
+        letter-spacing: 0.3px;
+        cursor: pointer;
+        transition:
+          transform 0.2s ease,
+          box-shadow 0.2s ease,
+          opacity 0.2s ease;
+        box-shadow: 0 4px 20px rgba(124, 106, 247, 0.4);
+      }
+
+      .submit-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 28px rgba(124, 106, 247, 0.55);
+      }
+
+      .submit-btn:active {
+        transform: translateY(0);
+        box-shadow: 0 4px 12px rgba(124, 106, 247, 0.35);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="card-header">
+        <h1>Get in touch</h1>
+        <p>Fill in the form and we'll get back to you.</p>
+      </div>
+      <form>
+        <div class="form-group">
+          <input
+            type="text"
+            id="fullname"
+            name="fullname"
+            placeholder=" "
+            autocomplete="name"
+          />
+          <label for="fullname">Full Name</label>
+        </div>
+        <div class="form-group">
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder=" "
+            autocomplete="email"
+          />
+          <label for="email">Email Address</label>
+        </div>
+        <button type="submit" class="submit-btn">Send Message</button>
+      </form>
+    </div>
+  </body>
+</html>
