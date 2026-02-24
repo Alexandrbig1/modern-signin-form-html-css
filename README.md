@@ -2,6 +2,8 @@
 
 A modern sign-in form built with pure HTML and CSS. No frameworks, no JavaScript.
 
+![Preview](public/images/modern-signin-form-html-css.jpg)
+
 ## Features
 
 - Floating label inputs
